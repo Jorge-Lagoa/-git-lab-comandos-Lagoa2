@@ -59,10 +59,9 @@ git switch -c rama-desechable
 echo "Error 1" > test.txt && git add . && git commit -m "Commit erróneo 1"
 echo "Error 2" >> test.txt && git add . && git commit -m "Commit erróneo 2"
 
-# Revert: anula el último commit creando uno nuevo inverso
 git revert HEAD --no-edit
 
-# Reset --hard: elimina por completo el último commit y sus cambios del historial
+
 git reset --hard HEAD~1
 
 git reflog
@@ -79,7 +78,7 @@ git pull --rebase origin main
 
 git cherry-pick 9f8e7d6
 
-# Bisect: búsqueda binaria para detectar qué commit introdujo un fallo
+
 git bisect start
 git bisect bad                
 git bisect good HEAD~4       
