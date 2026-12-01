@@ -22,7 +22,6 @@ echo "Código de la nueva función" > funcion.txt
 git add funcion.txt
 git commit -m "Implementada nueva función"
 
-
 git switch main
 
 
